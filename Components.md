@@ -1,0 +1,1 @@
+![](https://github.com/LouisKruger/portfolio_web-based-video-editor/blob/master/documentation/Web%20based%20video%20editor%20components.png)
